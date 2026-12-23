@@ -78,6 +78,10 @@ a.ws{display:flex;flex-direction:column;gap:6px;padding:16px;border:1.5px solid 
 a.ws:hover,a.ws:focus-visible{border-color:#9b87e6;box-shadow:0 8px 22px rgba(29,78,216,.10);transform:translateY(-2px);outline:none}
 .ab{font-weight:700;font-size:17px;line-height:1.25}
 .ti{font-size:14.5px;color:#3a4657;line-height:1.4}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tag{font-size:12.5px;font-weight:600;line-height:1;padding:5px 9px;border-radius:999px;background:#fff;border:1px solid}
+.tag.ar{color:#1f2a44;border-color:#9aa5bd}
+.tag.na{color:#6b5a3a;border-color:#d6c49a;background:#fffaf0}
 .ft{margin-top:auto;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;padding-top:8px}
 .dl{color:var(--green);font-weight:600}
 .arr{font-size:13.5px;color:var(--green);margin-top:-2px}
@@ -165,23 +169,23 @@ footer .me a{border-color:transparent}
 <script>
 {
 const W=[
-["Agents4DocData","Agentic Intelligence and Grounded Reasoning over Documents and Structured Data","https://agents4docdata-workshop.github.io/coling-2027/","2027-01-05",""],
-["AIGCTrustDetect","AI-Generated Content Detection and Trustworthy Governance","https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/","2027-01-10","2027-02-14"],
-["BilingLM","Bilingualism and Language Modeling","https://bilinglm.github.io/","2027-01-05",""],
-["CMCL","Cognitive Modeling and Computational Linguistics","https://sites.google.com/view/cmclworkshop","2027-01-15",""],
-["CRAFT","Curation, Reproducibility, and Accountability for Training Foundation Models","https://craft-2027.github.io/","2027-01-22",""],
-["FATA","Community-Based and Socially Aware Approaches to Natural Language Processing","https://fata-workshop.github.io/","2027-01-15","2027-02-15"],
-["FLoRes","Efficient NLP for Low-Resource Languages","https://flores-workshop.github.io/","2027-01-19","2027-02-17"],
-["LaMoS","Language Models in Society: Understanding and Measuring Real-World Impact","https://lamos-workshop.github.io/","2027-01-15",""],
-["LoResMT","Tenth Workshop on Technologies for Machine Translation of Low-Resource Languages","https://www.loresmt.org/","2027-01-10","2027-02-15"],
-["MeLLM","Multilinguality in the Era of Large Language Models","https://www.mellm.org/index.html","2027-02-11","2027-02-25"],
-["NLP4Ecology","Ecology, Environment, and Natural Language Processing","https://nlp4ecology2027.di.unito.it/","2027-01-12",""],
-["SIGTYP","Research in Computational Linguistic Typology and Multilingual NLP","https://sigtyp.github.io/workshop.html","2027-01-05",""],
-["SLT-Eval","Speech and Language Technologies Evaluation Workshop","https://slteval.github.io/","2027-01-22","2027-01-30"],
-["TrustNLP","Seventh Workshop on Trustworthy Natural Language Processing","https://trustnlpworkshop.github.io/","2027-01-05",""],
-["UserPlural","The User, Plural: Heterogeneity and Interaction in User Simulation","https://userplural.github.io/","2027-01-20","2027-02-16"],
-["WASSA","Computational Approaches to Subjectivity, Sentiment and Social Media Analysis","https://workshop-wassa.github.io/","2027-01-19","2027-02-02"],
-["WLCD","What LLMs Can(not) Do","https://what-llms-can-not-do.org","2027-02-15",""]
+["Agents4DocData","Agentic Intelligence and Grounded Reasoning over Documents and Structured Data","https://agents4docdata-workshop.github.io/coling-2027/","2027-01-05","","B"],
+["AIGCTrustDetect","AI-Generated Content Detection and Trustworthy Governance","https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/","2027-01-10","2027-02-14",""],
+["BilingLM","Bilingualism and Language Modeling","https://bilinglm.github.io/","2027-01-05","","B"],
+["CMCL","Cognitive Modeling and Computational Linguistics","https://sites.google.com/view/cmclworkshop","2027-01-15","","B"],
+["CRAFT","Curation, Reproducibility, and Accountability for Training Foundation Models","https://craft-2027.github.io/","2027-01-22","","B"],
+["FATA","Community-Based and Socially Aware Approaches to Natural Language Processing","https://fata-workshop.github.io/","2027-01-15","2027-02-15","B"],
+["FLoRes","Efficient NLP for Low-Resource Languages","https://flores-workshop.github.io/","2027-01-19","2027-02-17","B"],
+["LaMoS","Language Models in Society: Understanding and Measuring Real-World Impact","https://lamos-workshop.github.io/","2027-01-15","","B"],
+["LoResMT","Tenth Workshop on Technologies for Machine Translation of Low-Resource Languages","https://www.loresmt.org/","2027-01-10","2027-02-15","A"],
+["MeLLM","Multilinguality in the Era of Large Language Models","https://www.mellm.org/index.html","2027-02-11","2027-02-25","B"],
+["NLP4Ecology","Ecology, Environment, and Natural Language Processing","https://nlp4ecology2027.di.unito.it/","2027-01-12","","B"],
+["SIGTYP","Research in Computational Linguistic Typology and Multilingual NLP","https://sigtyp.github.io/workshop.html","2027-01-05","","B"],
+["SLT-Eval","Speech and Language Technologies Evaluation Workshop","https://slteval.github.io/","2027-01-22","2027-01-30","A"],
+["TrustNLP","Seventh Workshop on Trustworthy Natural Language Processing","https://trustnlpworkshop.github.io/","2027-01-05","","B"],
+["UserPlural","The User, Plural: Heterogeneity and Interaction in User Simulation","https://userplural.github.io/","2027-01-20","2027-02-16","B"],
+["WASSA","Computational Approaches to Subjectivity, Sentiment and Social Media Analysis","https://workshop-wassa.github.io/","2027-01-19","2027-02-02",""],
+["WLCD","What LLMs Can(not) Do","https://what-llms-can-not-do.org","2027-02-15","","B"]
 ];
 const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmt=d=>{if(!d)return 'TBA';const [y,m,dd]=d.split('-');return `${M[m-1]} ${+dd}, ${y}`};
@@ -207,7 +211,7 @@ function draw(){
  const f=W.filter(w=>(!s||(w[0]+' '+w[1]).toLowerCase().includes(s))&&(!sel||w[3]===(sel==='tba'?'':sel)));
  document.getElementById('count').textContent=`${f.length} workshop${f.length===1?'':'s'}`;
  const html=G.map(g=>{const ws=f.filter(w=>w[3]===g).sort((x,y)=>key(x).localeCompare(key(y)));if(!ws.length)return '';const [st]=status(g);
-  return `<section><div class="gh"><h2>${fmt(g)}</h2><span class="d">${g?st:''}</span><span class="c">${ws.length} workshop${ws.length>1?'s':''}</span></div><div class="grid">${ws.map(([a,t,u,d,r])=>`<a class="ws" href="${e(u)}" target="_blank" rel="noopener"><div class="ab">${e(a||t)}</div>${a?`<div class="ti">${e(t)}</div>`:''}<div class="ft">${d?`<span class="dl">Deadline: ${fmt(d)}</span>`:'<span class="dl tba">Deadline: TBA</span>'}<span class="open">Open ↗</span></div>${r?`<div class="arr">ARR commitment: ${fmt(r)}</div>`:''}</a>`).join('')}</div></section>`}).join('');
+  return `<section><div class="gh"><h2>${fmt(g)}</h2><span class="d">${g?st:''}</span><span class="c">${ws.length} workshop${ws.length>1?'s':''}</span></div><div class="grid">${ws.map(([a,t,u,d,r,k])=>`<a class="ws" href="${e(u)}" target="_blank" rel="noopener"><div class="ab">${e(a||t)}</div>${a?`<div class="ti">${e(t)}</div>`:''}${k?`<div class="tags">${k!=='N'?'<span class="tag ar">Archival</span>':''}${k!=='A'?'<span class="tag na">Non-archival</span>':''}</div>`:''}<div class="ft">${d?`<span class="dl">Deadline: ${fmt(d)}</span>`:'<span class="dl tba">Deadline: TBA</span>'}<span class="open">Open ↗</span></div>${r?`<div class="arr">ARR commitment: ${fmt(r)}</div>`:''}</a>`).join('')}</div></section>`}).join('');
  L.innerHTML=html||'<p class="none">No workshops match your search.</p>';
 }
 q.addEventListener('input',draw);
